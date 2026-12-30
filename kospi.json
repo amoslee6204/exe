@@ -1,15 +1,15 @@
 {
   "name": "KOSPI",
   "current": {
-    "date": "2026-12-28",
-    "value": 5238.44
+    "date": "2026-12-30",
+    "value": 5145.98
   },
   "previous": {
-    "date": "2026-12-24",
-    "value": 5246.43
+    "date": "2026-12-29",
+    "value": 5238.44
   },
-  "change": -7.99,
-  "changePct": -0.15,
-  "asOf": "2026-12-29 20:05",
+  "change": -92.46,
+  "changePct": -1.77,
+  "asOf": "2026-12-30 13:41",
   "source": "Yahoo Finance"
 }
